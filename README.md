@@ -1,4 +1,4 @@
-# IPK Project 2 - Client for a Chat Server
+# Client for a Chat Server
 ## Introduction
 
 This project implements a client for a chat server that uses the IPK25CHAT protocol. The goal of the project is to create a reliable client that allows the user to communicate with the server via text messages, join different channels, and receive responses from the server and react to them appropriately.
